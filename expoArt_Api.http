@@ -1,0 +1,6 @@
+@expoArt_Api_HostAddress = http://localhost:5201
+
+GET {{expoArt_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
